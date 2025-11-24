@@ -1,0 +1,176 @@
+.adbanner1{
+    float: left;
+    top: 0;
+    position: sticky;
+}
+
+@media screen and (max-width:912px) {  
+  .adbanner1 {
+    display:none;
+  }
+}
+
+.adbanner2{
+    float: right;
+    top: 0;
+    position: sticky;
+}
+@media screen and (max-width:912px) {  
+  .adbanner2 {
+    display:none;
+  }
+}
+
+.background{
+    background-image: url(Fore_Background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border: #777777 solid;
+}
+
+.Border{
+    border: 20px solid;
+    border-color: rgb(88, 88, 88);
+    background-repeat: no-repeat;
+}
+
+.card{
+    max-width: 300px;
+    padding: 5px;
+    margin: 10px;
+}
+
+.Caption{
+    background-color: brown;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    border-style: groove;
+    margin: 20px;
+    padding-block: 30px;
+    color: antiquewhite;
+    font-size: 100pt;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.CaptionBackground{
+    background-position: center;
+    background-image: url(pngtree-lava-background-image_573522.jpg);
+    margin:5px;
+    padding: 30px;
+}
+
+.contactinput{
+    text-align: center;
+    margin: 10px 50px;
+}
+
+.Footer{
+    background-color: rgb(41, 41, 41);
+    color: aliceblue;
+    padding: 10px 30px;
+    font-size: 20px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.InnerNavBar{
+    background-color: rgb(255, 255, 255);
+    padding-block: 10px;
+    font-weight: 100;
+    padding: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.Image1{
+    margin: 10px;
+    padding: 5px;
+}
+
+.InputContact{
+    margin: 20px;
+    padding: 20px;
+    text-align: center;
+    align-items: center;
+    border-style: double;
+}
+
+.MainCaption{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 50px 10px;
+    color: aliceblue;
+    font-size: 50px;
+    text-shadow: -2px -2px 0 #000,
+                2px -2px 0 #000,
+                -2px 2px 0 #000,
+                2px 2px 0 #000,
+                -3px 0px 0 #000,
+                3px 0px 0 #000,
+                0px -3px 0 #000,
+                0px 3px 0 #000;;
+}
+
+.MiniCaption{
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: aliceblue;
+
+    text-shadow: -2px -2px 0 #000,
+                2px -2px 0 #000,
+                -2px 2px 0 #000,
+                2px 2px 0 #000,
+                -3px 0px 0 #000,
+                3px 0px 0 #000,
+                0px -3px 0 #000,
+                0px 3px 0 #000;;
+}
+
+.NavBar{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 30px;
+}
+
+.nav-item:hover{
+    background-color: rgb(181, 192, 245);
+    border-radius: 6px;
+    padding: 5px;
+}
+
+.ProductButton{
+    margin: 2px;
+    border: 5px solid;
+    background-color: rgb(212, 112, 112);
+    font-size: 100px;
+    container: py-5;
+    text-align: center;
+    padding: 1px;
+    border-radius: 8px;
+}
+
+.ProductButton:hover{
+    color: rgb(119, 38, 38);
+}
+
+.ProductImages{
+    align-content: center;
+    grid-row: auto;
+}
+
+.ProductButton{
+    display: flex;
+    justify-self: center;
+}
+
+.ProductCards{
+    grid-column: 6;
+    align-items: center;
+    text-align: center;
+    align-content: center;
+}
+
+.SendBtn{
+    padding-block: 20px;
+    columns: 1;
+    padding: 5px;
+}
